@@ -1,0 +1,16 @@
+data_1 = [['mountianA',10,5,'ahd'],['mountianB',10,5,'ahd'],['mountianC',10,5,'ahd']]
+#data_2 = [['mountianA',11,6,'ahd'],['mountianB',4,5,'ahd'],['mountianC',12,5,'ahd']]
+data_2 = [['mountA','mountB','mountC'],[10,12,15],[4,3,12],['ahd','ahd','ahd']]
+
+out_put = [] 
+for s in data_1: 
+    print(s)
+dictionary = {}
+
+dictionary[s[0]] = {
+         'height' : s[1],
+         'width' : s[2],
+         'location' : s[3]
+     } 
+out_put.append(dictionary) 
+print(out_put) 
