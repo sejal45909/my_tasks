@@ -1,0 +1,13 @@
+ram = input("Type Name: ")
+
+
+def my(ram):
+    count = {}
+    for i in ram:
+        if i in count:
+            count[i] +=  1
+        else:
+            count[i] = 1
+    print(count)
+
+my(ram)
