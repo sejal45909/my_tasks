@@ -1,0 +1,77 @@
+compny = [
+    {
+        'compnyA':[
+            {
+                'sales_Department':[
+                    {'name': 'sejal','salary': 100000},
+                    {'name': 'dax','salery': 100000},
+                    {'name': 'neha','salery': 90000},
+                ]
+            },
+            {
+                'Acc_Department':[
+                    {'name':'minu','salary': 200000},
+                    {'name':'keya','salary': 150000},
+                    {'name':'harsh','salary':120000}
+                ]
+            }
+        ]
+    },
+    {
+        'compny_B':[
+            {
+            'selse_Department':
+                [
+                    {'name': 'Diya','salary':12000},
+                    {'name': 'dipti','salary':10000},
+                    {'name': 'ram','salary': 90000}
+                ]
+            },
+            {'manager_department':
+                [
+                    {'name':'kevin','salary':300000},
+                    {'name':'sita','salary':250000},
+                    {'name':'laxman','salary':150000}
+                ]
+            }
+            ]
+        },
+    {
+        'compnyC':[
+            {
+            'worker_department':
+                [
+                    {'name':'Diya','salary':21000},
+                    {'name':'Divya','salary':20000},
+                    {'name':'urmila','salary':15000}
+                ]
+            },
+            {'acc_department':
+                [
+                    {'name':'prinshi','salary':250000},
+                    {'name':'mansi','salary':20000},
+                    {'name':'Osho','salary':150000}
+                ]
+            }
+                ]
+    }
+
+        #]
+    #}
+]
+r = input("Enter a compny name: ")
+
+for item in compny:
+    if 'compnyA' in item:
+        print(item['compnyA'])
+
+
+s = input("Enter a compny name: ")
+for item in compny:
+    if 'compny_B' in item:
+        print(item['compny_B'])
+
+a = input("Enter a compny Name: ")
+for item in compny:
+    if 'compnyC' in item:
+        print(item['compnyC'])
