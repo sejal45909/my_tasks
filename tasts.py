@@ -15,3 +15,12 @@ if char in char_count:
     for char in t:
         if char == "a" or char == "e" or char =="i" or char == "o" or char == "u":
             print(char)
+
+
+x = input("enter name")
+
+dict = {}
+
+for cher in x:
+    if cher == "a" or cher == "e" or cher == "i" or cher == "o" or cher == "u":
+        print(cher)
